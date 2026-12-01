@@ -51,8 +51,6 @@ I enjoy learning new technologies, exploring how things work, and building my te
 
 ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
-
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=hasnalepranav&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub Stats" />
