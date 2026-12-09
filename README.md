@@ -52,29 +52,11 @@ I enjoy learning new technologies, exploring how things work, and building my te
 
 <div align="center">
 
-  <a href="https://github.com/hasnalepranav">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=hasnalepranav&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&border_radius=15&card_width=420" alt="GitHub Statistics" />
-  </a>
-
-  <a href="https://github.com/hasnalepranav">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasnalepranav&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=15&card_width=320" alt="Top Languages" />
-  </a>
+  <img src="https://github-stats-extended.vercel.app/api?username=hasnalepranav&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" alt="GitHub Statistics" />
 
   <br/><br/>
 
-  <a href="https://github.com/hasnalepranav">
-    <img src="https://streak-stats.demolab.com/?user=hasnalepranav&theme=tokyonight&hide_border=true&border_radius=15&date_format=M%20j%5B%2C%20Y%5D&timezone=Asia%2FKolkata" width="70%" alt="GitHub Contribution Streak" />
-  </a>
-
-  <br/><br/>
-
-  <a href="https://github.com/hasnalepranav">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hasnalepranav&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&area_color=1a1b27&hide_border=true&radius=12&custom_title=Contribution%20Activity" width="98%" alt="GitHub Contribution Activity" />
-  </a>
-
-  <br/><br/>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=hasnalepranav&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="98%" alt="GitHub Trophies" />
+  <img src="https://streak-stats.demolab.com/?user=hasnalepranav&theme=tokyonight&hide_border=true&border_radius=15&timezone=Asia%2FKolkata" alt="GitHub Contribution Streak" />
 
 </div>
 
